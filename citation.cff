@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use DART in your research, please cite our paper."
+title: "DART: Scaling a Shape Representation Across Anatomical Classes and Imaging Modalities"
+authors:
+  - family-names: Swarna
+    given-names: Koushik
+  - family-names: Bassi
+    given-names: Pedro R. A. S.
+  - family-names: Ngo
+    given-names: Lam
+  - family-names: Li
+    given-names: Wenxuan
+  - family-names: Yang
+    given-names: Jiancheng
+  - family-names: Yuille
+    given-names: Alan
+  - family-names: Zhou
+    given-names: Zongwei
+url: "https://www.cs.jhu.edu/~zongwei/publication/swarna2026dart.pdf"
