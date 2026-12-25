@@ -48,9 +48,6 @@ Our main dataset comprises 20,502 indexed CT volumes originating from CancerVers
 
 Instructions for downloading the complete dataset, individual cases, selected anatomical structures, and combined segmentation maps are provided [here](data/README.md).
 
-> [!NOTE]
-> These annotations are automatically generated and should not be interpreted as expert-annotated ground truth. Full file-level completeness verification is pending.
-
 ## DART Models
 
 | Model | Task | Classes | Parameters | Download |
