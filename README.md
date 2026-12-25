@@ -24,13 +24,13 @@ Koushik Swarna¹, Pedro R. A. S. Bassi¹, Lam Ngo²˒³, Wenxuan Li¹, Jiancheng
 
 [![Paper](https://img.shields.io/badge/PDF-Paper-red)](https://www.cs.jhu.edu/~zongwei/publication/swarna2026dart.pdf)
 [![Model](https://img.shields.io/badge/🤗-Model-yellow)](https://huggingface.co/koushikswarna/DART-Seg)
-[![Dataset](https://img.shields.io/badge/🤗-Dataset-yellow)](https://huggingface.co/datasets/koushikswarna/alphahypothesis/tree/main)
+[![Dataset](https://img.shields.io/badge/🤗-Dataset-yellow)](https://huggingface.co/datasets/koushikswarna/alphahypothesis)
 
 ## Dataset
 
 Our main dataset is available on Hugging Face:
 
-https://huggingface.co/datasets/koushikswarna/alphahypothesis/tree/main
+https://huggingface.co/datasets/koushikswarna/alphahypothesis
 
 The dataset provides large-scale anatomical and lesion annotations for developing and evaluating 3D medical image segmentation models.
 
