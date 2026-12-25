@@ -13,7 +13,7 @@ We present DART (Diffusion for Anatomical Reshaping with Text), a unified 3D ana
 Using anatomically refined annotations, we also develop DART-Seg, an efficient text-prompted 3D CT segmentation model supporting 286 anatomical structures and lesions with only 39 million parameters.
 
 > [!IMPORTANT]
-> DART-Seg pretrained weights and our main dataset are available on Hugging Face. The DART diffusion model is coming soon!
+> DART-Seg pretrained weights and our main dataset are available on Hugging Face. The DART diffusion model and an additional **25,000 annotated CT scans** are coming soon!
 
 ## Paper
 
@@ -47,6 +47,9 @@ Our main dataset comprises 20,502 indexed CT volumes originating from CancerVers
 **[Download the dataset on Hugging Face](https://huggingface.co/datasets/koushikswarna/alphahypothesis)**
 
 Instructions for downloading the complete dataset, individual cases, selected anatomical structures, and combined segmentation maps are provided [here](data/README.md).
+
+> [!NOTE]
+> We are preparing the release of an additional 25,000 annotated CT scans, expanding our dataset to over 45,000 CT volumes. Stay tuned!
 
 ## DART Models
 
@@ -83,8 +86,9 @@ Examples of direct inference, supported prompts, optional postprocessing, and Py
 
 - [x] Release paper
 - [x] Release DART-Seg pretrained model
-- [x] Release main dataset
+- [x] Release main dataset (20,502 CT scans)
 - [x] Release direct inference instructions
+- [ ] Release additional 25,000 annotated CT scans
 - [ ] Release DART diffusion model
 - [ ] Release diffusion inference instructions
 
