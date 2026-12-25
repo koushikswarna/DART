@@ -1,0 +1,286 @@
+3rd a2
+3rd a3
+adrenal gland
+anterior communicating artery
+anterior hippocampus
+aorta
+arytenoid
+basilar artery
+brachiocephalic trunk
+brain
+brain tumor edema
+brainstem
+bridge
+buccal mucosa
+cervical esophagus
+colon
+colon cancer
+costal cartilages
+cricopharyngeal inlet
+crown
+duodenum
+enhancing brain tumor
+esophagus
+gallbladder
+glottis
+heart
+hepatic vessel
+hippocampus
+icvs
+implant
+inferior vena cava
+intervertebral discs
+kidney
+kidney cyst
+kidney tumor
+left adrenal gland
+left anterior cerebral artery a1-a2 segment
+left anterior cerebral artery a3 segment
+left anterior choroidal artery
+left anterior eyeball
+left anterior inferior cerebellar artery
+left atrial appendage
+left atrium
+left autochthonous back muscle
+left basal vein of rosenthal
+left brachiocephalic vein
+left carotid artery
+left clavicle
+left cochlea
+left common carotid artery
+left common iliac artery
+left common iliac vein
+left femoral head
+left femur
+left gluteus maximus
+left gluteus medius
+left gluteus minimus
+left hip bone
+left humerus
+left iliopsoas
+left inferior alveolar canal
+left internal carotid artery
+left kidney
+left kidney cyst
+left lacrimal gland
+left lower canine
+left lower canine pulp
+left lower central incisor
+left lower central incisor pulp
+left lower first molar
+left lower first molar pulp
+left lower first premolar
+left lower first premolar pulp
+left lower lateral incisor
+left lower lateral incisor pulp
+left lower second molar
+left lower second molar pulp
+left lower second premolar
+left lower second premolar pulp
+left lower third molar (wisdom tooth)
+left lower third molar (wisdom tooth) pulp
+left lung
+left lung lower lobe
+left lung upper lobe
+left mandibular incisive canal
+left maxillary sinus
+left middle cerebral artery m1 segment
+left middle cerebral artery m2 segment
+left middle cerebral artery m3 segment
+left ophthalmic artery
+left optic nerve
+left parotid gland
+left posterior cerebral artery p1-p2 segment
+left posterior cerebral artery p3-p4 segment
+left posterior communicating artery
+left posterior eyeball
+left posterior inferior cerebellar artery
+left rib 1
+left rib 10
+left rib 11
+left rib 12
+left rib 2
+left rib 3
+left rib 4
+left rib 5
+left rib 6
+left rib 7
+left rib 8
+left rib 9
+left scapula
+left subclavian artery
+left submandibular gland
+left superior cerebellar artery
+left upper canine
+left upper canine pulp
+left upper central incisor
+left upper central incisor pulp
+left upper first molar
+left upper first molar pulp
+left upper first premolar
+left upper first premolar pulp
+left upper lateral incisor
+left upper lateral incisor pulp
+left upper second molar
+left upper second molar pulp
+left upper second premolar
+left upper second premolar pulp
+left upper third molar (wisdom tooth)
+left upper third molar (wisdom tooth) pulp
+left vertebral artery
+lingual canal
+lips
+liver
+liver tumor
+lung tumor
+mandible
+maxilla
+non-enhancing brain tumor
+optic chiasm
+oral cavity
+pancreas
+pancreatic tumor
+pharynx
+pituitary gland
+portal vein and splenic vein
+posterior hippocampus
+prostate
+prostate peripheral zone
+prostate transition zone
+pulmonary vein
+rectum
+right adrenal gland
+right anterior cerebral artery a1-a2 segment
+right anterior cerebral artery a3 segment
+right anterior choroidal artery
+right anterior eyeball
+right anterior inferior cerebellar artery
+right autochthonous back muscle
+right basal vein of rosenthal
+right brachiocephalic vein
+right carotid artery
+right clavicle
+right cochlea
+right common carotid artery
+right common iliac artery
+right common iliac vein
+right femoral head
+right femur
+right gluteus maximus
+right gluteus medius
+right gluteus minimus
+right hip bone
+right humerus
+right iliopsoas
+right inferior alveolar canal
+right internal carotid artery
+right kidney
+right kidney cyst
+right lacrimal gland
+right lower canine
+right lower canine pulp
+right lower central incisor
+right lower central incisor pulp
+right lower first molar
+right lower first molar pulp
+right lower first premolar
+right lower first premolar pulp
+right lower lateral incisor
+right lower lateral incisor pulp
+right lower second molar
+right lower second molar pulp
+right lower second premolar
+right lower second premolar pulp
+right lower third molar (wisdom tooth)
+right lower third molar (wisdom tooth) pulp
+right lung
+right lung lower lobe
+right lung middle lobe
+right lung upper lobe
+right mandibular incisive canal
+right maxillary sinus
+right middle cerebral artery m1 segment
+right middle cerebral artery m2 segment
+right middle cerebral artery m3 segment
+right ophthalmic artery
+right optic nerve
+right parotid gland
+right posterior cerebral artery p1-p2 segment
+right posterior cerebral artery p3-p4 segment
+right posterior communicating artery
+right posterior eyeball
+right posterior inferior cerebellar artery
+right rib 1
+right rib 10
+right rib 11
+right rib 12
+right rib 2
+right rib 3
+right rib 4
+right rib 5
+right rib 6
+right rib 7
+right rib 8
+right rib 9
+right scapula
+right subclavian artery
+right submandibular gland
+right superior cerebellar artery
+right upper canine
+right upper canine pulp
+right upper central incisor
+right upper central incisor pulp
+right upper first molar
+right upper first molar pulp
+right upper first premolar
+right upper first premolar pulp
+right upper lateral incisor
+right upper lateral incisor pulp
+right upper second molar
+right upper second molar pulp
+right upper second premolar
+right upper second premolar pulp
+right upper third molar (wisdom tooth)
+right upper third molar (wisdom tooth) pulp
+right vertebral artery
+sacrum
+skull
+small intestine
+spinal cord
+spleen
+sternum
+stomach
+straight sinus
+superior sagittal sinus
+superior vena cava
+supraglottic larynx
+thyroid gland
+trachea
+urinary bladder
+vein of galen
+vertebra c1
+vertebra c2
+vertebra c3
+vertebra c4
+vertebra c5
+vertebra c6
+vertebra c7
+vertebra l1
+vertebra l2
+vertebra l3
+vertebra l4
+vertebra l5
+vertebra s1
+vertebra t1
+vertebra t10
+vertebra t11
+vertebra t12
+vertebra t2
+vertebra t3
+vertebra t4
+vertebra t5
+vertebra t6
+vertebra t7
+vertebra t8
+vertebra t9
+vertebrae
