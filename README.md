@@ -27,26 +27,29 @@ Koushik Swarna¹, Pedro R. A. S. Bassi¹, Lam Ngo²˒³, Wenxuan Li¹, Jiancheng
 
 [Paper](https://www.cs.jhu.edu/~zongwei/publication/swarna2026dart.pdf) | [Models](https://huggingface.co/koushikswarna/DART-Seg) | [Dataset](https://huggingface.co/datasets/koushikswarna/alphahypothesis)
 
+★ We maintain a document for [Frequently Asked Questions](document/FAQ.md).
+
+★ The complete list of 286 supported DART-Seg prompts is available [here](prompts.txt).
+
 ## Dataset
 
-Our main dataset comprises 20,502 indexed CT volumes originating from CancerVerse, with automated annotations covering 286 anatomical and pathological classes, representing approximately 5.86 million expected individual segmentation masks.
+Our main dataset comprises 20,502 indexed CT volumes originating from CancerVerse, covering 286 anatomical and pathological classes and representing approximately 5.86 million expected individual segmentation masks generated using DART-Seg.
 
 | Property | Description |
 |---|---|
-| CT volumes | 20,502 |
+| Indexed CT volumes | 20,502 |
 | Anatomical and pathological classes | 286 |
 | Expected individual segmentation masks | 5,863,572 |
 | Annotation type | Voxel-wise 3D segmentation |
-| Annotation method | Automated using DART-Seg |
-| File format | NIfTI |
+| Annotation method | Automated |
 | Source imaging dataset | CancerVerse |
 
 **[Download the dataset on Hugging Face](https://huggingface.co/datasets/koushikswarna/alphahypothesis)**
 
-Instructions for downloading the entire dataset, individual cases, selected anatomical structures, and combined segmentation maps are available [here](data/README.md).
+Instructions for downloading the complete dataset, individual cases, selected anatomical structures, and combined segmentation maps are provided [here](data/README.md).
 
 > [!NOTE]
-> The annotations are automatically generated and should not be interpreted as expert-annotated ground truth. Full file-level completeness verification is pending.
+> These annotations are automatically generated and should not be interpreted as expert-annotated ground truth. Full file-level completeness verification is pending.
 
 ## DART Models
 
@@ -56,19 +59,17 @@ Instructions for downloading the entire dataset, individual cases, selected anat
 | DART-Seg | Text-prompted CT segmentation | 286 | 39M | [Hugging Face](https://huggingface.co/koushikswarna/DART-Seg) |
 
 > [!NOTE]
-> We will release DART diffusion checkpoints and corresponding inference instructions soon. Stay tuned!
+> We will release the DART diffusion model checkpoints and corresponding inference instructions soon. Stay tuned!
 
-### DART-Seg
+### DART-Seg: Direct Inference
 
-DART-Seg supports text-prompted segmentation of 286 anatomical structures and lesions in 3D CT volumes. Multiple anatomical structures can be segmented using shared image features and precomputed text embeddings.
-
-#### Installation
+Install the required dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-#### Direct inference on your own CT volumes
+Perform segmentation on your own CT volume:
 
 ```bash
 python direct_inference/infer.py \
@@ -77,34 +78,16 @@ python direct_inference/infer.py \
     --out preds/
 ```
 
-The model weights and supporting files are automatically downloaded from Hugging Face on the first run.
+The pretrained weights and supporting model files are automatically downloaded from Hugging Face.
 
-#### Supported anatomical structures
-
-```bash
-python direct_inference/infer.py --list
-```
-
-#### Optional postprocessing
-
-```bash
-python direct_inference/postprocess.py \
-    --input preds/ \
-    --out preds_cleaned/ \
-    --min-voxels 3000
-```
-
-> [!WARNING]
-> Only prompt for structures relevant to the input scan. Prompting for absent structures may produce false-positive segmentations. Optional component filtering may remove genuine small structures or lesions.
-
-Further inference instructions, Python API examples, and model specifications are provided [here](direct_inference/README.md).
+Examples of direct inference, supported prompts, optional postprocessing, and Python API usage are available [here](direct_inference/README.md).
 
 ## Stay Tuned
 
 - [x] Release paper
 - [x] Release DART-Seg pretrained model
 - [x] Release main dataset
-- [x] Release DART-Seg direct inference instructions
+- [x] Release direct inference instructions
 - [ ] Release DART diffusion model
 - [ ] Release diffusion inference instructions
 - [ ] Release benchmark reproduction code
@@ -129,11 +112,12 @@ The original CT volumes in our released dataset originate from CancerVerse, deve
 
 ## Contact
 
-For technical questions, suggestions, or requests, please open a GitHub issue.
+For questions, suggestions, and technical issues, please open a GitHub issue.
 
+*Correspondence: Zongwei Zhou (zzhou82@jh.edu)*
 
 ## License
 
-The pretrained DART-Seg model is released under CC BY-NC-SA 4.0. Please refer to the corresponding model and dataset cards for their applicable usage terms.
+DART-Seg pretrained weights are released under CC BY-NC-SA 4.0. Please refer to the respective model and dataset cards for their applicable usage terms.
 
-DART-Seg and the dataset are intended for research use and are not validated for clinical decision-making.
+The models and dataset are intended for research use and are not validated for clinical decision-making.
