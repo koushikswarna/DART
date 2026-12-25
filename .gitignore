@@ -221,3 +221,27 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Medical images
+*.nii
+*.nii.gz
+*.dcm
+
+# Model checkpoints
+*.safetensors
+*.pth
+*.pt
+*.ckpt
+
+# Downloaded resources
+data/alphahypothesis/
+weights/
+pretrained_weights/
+
+# Inference outputs
+preds/
+preds_cleaned/
+predictions/
+
+# Local configuration
+.env
