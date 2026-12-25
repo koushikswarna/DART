@@ -98,7 +98,7 @@ Please cite the following paper if you find our work helpful.
   author={Swarna, Koushik and Bassi, Pedro R. A. S. and Ngo, Lam and Li, Wenxuan and Yang, Jiancheng and Yuille, Alan and Zhou, Zongwei},
   booktitle={The Fifteenth International Conference on Learning Representations},
   year={2027},
-  url={https://www.cs.jhu.edu/~zongwei/publication/swarna2026dart.pdf}
+  url={https://arxiv.org/abs/2610.27605}
 }
 ```
 
