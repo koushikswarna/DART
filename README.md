@@ -73,6 +73,8 @@ python dart_seg.py --list
 ```
 
 Additional instructions are available in the [DART-Seg model card](https://huggingface.co/koushikswarna/DART-Seg).
+Examples of performing direct inference on CT volumes
+using DART-Seg are available [here](direct_inference/README.md).
 
 ## Stay Tuned
 
