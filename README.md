@@ -87,7 +87,6 @@ Examples of direct inference, supported prompts, optional postprocessing, and Py
 - [x] Release direct inference instructions
 - [ ] Release DART diffusion model
 - [ ] Release diffusion inference instructions
-- [ ] Release benchmark reproduction code
 
 ## Citation
 
